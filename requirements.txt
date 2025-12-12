@@ -1,0 +1,11 @@
+asgiref
+Django
+djangorestframework
+djangorestframework_simplejwt
+PyJWT
+sqlparse
+tzdata
+drf-spectacular
+python-dotenv
+psycopg2
+supabase
